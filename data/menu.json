@@ -1,0 +1,5 @@
+{
+  "dishes": [
+    { "id": 1, "name": "Стейк", "price": 2800, "category": "main" }
+  ]
+}

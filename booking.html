@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронирование | Вкус & Точка</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo__text">Вкус & Точка</span>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav__link">Главная</a>
+                    <a href="menu.html" class="nav__link">Меню</a>
+                    <a href="booking.html" class="nav__link active">Бронирование</a>
+                    <a href="about.html" class="nav__link">О нас</a>
+                    <a href="index.html#contacts" class="nav__link">Контакты</a>
+                </nav>
+                <div class="header__actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="auth.html" class="user-icon">
+                        <i class="fas fa-user"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="booking-page">
+        <div class="container">
+            <div class="booking__grid">
+                <div class="booking__info">
+                    <h1 class="page-title">Забронировать стол</h1>
+                    <form id="booking-form" class="booking-form">
+                        <div class="form-group"><label>Ваше имя *</label><input type="text" id="name" required></div>
+                        <div class="form-group"><label>Телефон *</label><input type="tel" id="phone" required></div>
+                        <div class="form-row">
+                            <div class="form-group"><label>Дата *</label><input type="text" id="date" placeholder="Выберите дату" required></div>
+                            <div class="form-group"><label>Время *</label><select id="time" required><option value="">Выберите</option><option value="12:00">12:00</option><option value="13:00">13:00</option><option value="14:00">14:00</option><option value="15:00">15:00</option><option value="16:00">16:00</option><option value="17:00">17:00</option><option value="18:00">18:00</option><option value="19:00">19:00</option><option value="20:00">20:00</option><option value="21:00">21:00</option><option value="22:00">22:00</option></select></div>
+                        </div>
+                        <div class="form-group"><label>Количество гостей *</label><input type="number" id="guests" min="1" max="12" value="2" required></div>
+                        <div class="form-group"><label>Особые пожелания</label><textarea id="comment" rows="2" placeholder="Аллергии, предпочтения..."></textarea></div>
+                        <button type="submit" class="btn btn--primary btn--full">Забронировать</button>
+                    </form>
+                </div>
+                <div class="booking__rules">
+                    <h3>Правила бронирования</h3>
+                    <ul><li><i class="fas fa-check-circle"></i> Бесплатная отмена за 2 часа</li><li><i class="fas fa-check-circle"></i> Стол удерживается 20 минут</li><li><i class="fas fa-check-circle"></i> Для компаний от 8 человек — предоплата</li></ul>
+                    <div class="info-block"><i class="fas fa-phone-alt"></i><p>Или позвоните нам:<br><strong>+7 (495) 123-45-67</strong></p></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__col"><h3>Вкус & Точка</h3><p>Ресторан авторской кухни</p><p>Работаем с 2020 года</p><p><i class="fas fa-star" style="color:#c7a04b;"></i><i class="fas fa-star" style="color:#c7a04b;"></i><i class="fas fa-star" style="color:#c7a04b;"></i><i class="fas fa-star" style="color:#c7a04b;"></i><i class="fas fa-star-half-alt" style="color:#c7a04b;"></i> 4.8</p></div>
+                <div class="footer__col"><h3>Меню</h3><ul><li><a href="menu.html">🍢 Закуски</a></li><li><a href="menu.html">🥣 Супы</a></li><li><a href="menu.html">🍽 Основные</a></li><li><a href="menu.html">🍰 Десерты</a></li><li><a href="menu.html">🍷 Напитки</a></li></ul></div>
+                <div class="footer__col"><h3>Контакты</h3><ul><li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li><li><i class="fas fa-envelope"></i> info@vkus-tochka.ru</li><li><i class="fas fa-map-marker-alt"></i> Москва, Тверская, 15</li><li><i class="fas fa-clock"></i> 12:00 — 00:00</li></ul></div>
+                <div class="footer__col"><h3>Соцсети</h3><div class="social-links"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-telegram"></i></a><a href="#"><i class="fab fa-vk"></i></a><a href="#"><i class="fab fa-whatsapp"></i></a></div><p><i class="fas fa-credit-card"></i> Принимаем карты</p><p><i class="fas fa-truck"></i> Доставка от 1500 ₽</p></div>
+            </div>
+            <div class="footer__bottom"><p>© 2026 Вкус & Точка. Все права защищены.</p><p><a href="#" style="color:#999;">Политика конфиденциальности</a> | <a href="#" style="color:#999;">Пользовательское соглашение</a></p></div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

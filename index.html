@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вкус & Точка | Ресторан авторской кухни</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo__text">Вкус & Точка</span>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav__link active">Главная</a>
+                    <a href="menu.html" class="nav__link">Меню</a>
+                    <a href="booking.html" class="nav__link">Бронирование</a>
+                    <a href="about.html" class="nav__link">О нас</a>
+                    <a href="#contacts" class="nav__link">Контакты</a>
+                </nav>
+                <div class="header__actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="auth.html" class="user-icon">
+                        <i class="fas fa-user"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero__content">
+            <h1 class="hero__title">Вкус, который вдохновляет</h1>
+            <p class="hero__subtitle">Авторская кухня от шеф-повара Богдана Мясова</p>
+            <div class="hero__buttons">
+                <a href="menu.html" class="btn btn--primary">Смотреть меню</a>
+                <a href="booking.html" class="btn btn--secondary">Забронировать стол</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container">
+            <div class="about__inner">
+                <div class="about__image">
+                    <img src="img/about.jpg" alt="Интерьер ресторана">
+                </div>
+                <div class="about__text">
+                    <h2 class="section-title">О ресторане</h2>
+                    <p>«Вкус & Точка» — это пространство, где кулинарное искусство встречается с уютом. Мы используем только свежие продукты от локальных фермеров.</p>
+                    <p>Наша миссия — дарить гостям гастрономические впечатления.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="popular-dishes">
+        <div class="container">
+            <h2 class="section-title">Популярные блюда</h2>
+            <div class="dishes-grid" id="popular-dishes"></div>
+        </div>
+    </section>
+
+    <section class="advantages">
+        <div class="container">
+            <div class="advantages__grid">
+                <div class="advantage-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Свежие продукты</h3>
+                    <p>Ежедневная поставка от фермеров</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Авторская кухня</h3>
+                    <p>Уникальные рецепты от шеф-повара</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Быстрая подача</h3>
+                    <p>Среднее время — 15 минут</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fas fa-wine-glass-alt"></i>
+                    <h3>Винная карта</h3>
+                    <p>Более 50 позиций из разных стран</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts__inner">
+                <div class="contacts__info">
+                    <div class="contact-item"><i class="fas fa-map-marker-alt"></i><p>г. Москва, ул. Тверская, 15</p></div>
+                    <div class="contact-item"><i class="fas fa-phone"></i><p>+7 (495) 123-45-67</p></div>
+                    <div class="contact-item"><i class="fas fa-envelope"></i><p>info@vkus-tochka.ru</p></div>
+                    <div class="contact-item"><i class="fas fa-clock"></i><p>Ежедневно: 12:00 — 00:00</p></div>
+                </div>
+                <div class="contacts__map" id="map"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__col">
+                    <h3>Вкус & Точка</h3>
+                    <p>Ресторан авторской кухни в центре Москвы</p>
+                    <p>Работаем с 2020 года</p>
+                    <p>
+                        <i class="fas fa-star" style="color: #c7a04b;"></i>
+                        <i class="fas fa-star" style="color: #c7a04b;"></i>
+                        <i class="fas fa-star" style="color: #c7a04b;"></i>
+                        <i class="fas fa-star" style="color: #c7a04b;"></i>
+                        <i class="fas fa-star-half-alt" style="color: #c7a04b;"></i> 4.8
+                    </p>
+                </div>
+                <div class="footer__col">
+                    <h3>Меню</h3>
+                    <ul>
+                        <li><a href="menu.html">🍢 Закуски</a></li>
+                        <li><a href="menu.html">🥣 Супы</a></li>
+                        <li><a href="menu.html">🍽 Основные блюда</a></li>
+                        <li><a href="menu.html">🍰 Десерты</a></li>
+                        <li><a href="menu.html">🍷 Напитки</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@vkus-tochka.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, Тверская, 15</li>
+                        <li><i class="fas fa-clock"></i> 12:00 — 00:00</li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h3>Мы в соцсетях</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <p><i class="fas fa-credit-card"></i> Принимаем карты</p>
+                    <p><i class="fas fa-truck"></i> Доставка от 1500 ₽</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Вкус & Точка. Все права защищены.</p>
+                <p>
+                    <a href="#" style="color:#999;">Политика конфиденциальности</a> |
+                    <a href="#" style="color:#999;">Пользовательское соглашение</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

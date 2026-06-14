@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина | Вкус & Точка</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo__text">Вкус & Точка</span>
+                    </a>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav__link">Главная</a>
+                    <a href="menu.html" class="nav__link">Меню</a>
+                    <a href="booking.html" class="nav__link">Бронирование</a>
+                    <a href="about.html" class="nav__link">О нас</a>
+                    <a href="index.html#contacts" class="nav__link">Контакты</a>
+                </nav>
+                <div class="header__actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="auth.html" class="user-icon">
+                        <i class="fas fa-user"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-page">
+        <div class="container">
+            <h1 class="page-title">Корзина</h1>
+            <div class="cart__grid">
+                <div class="cart-items" id="cart-items"></div>
+                <div class="cart-summary">
+                    <h3>Итого</h3>
+                    <div class="summary-row"><span>Товаров:</span><span id="cart-total-items">0</span></div>
+                    <div class="summary-row"><span>Сумма:</span><span id="cart-subtotal">0 ₽</span></div>
+                    <div class="summary-row"><span>Доставка:</span><span id="cart-delivery">0 ₽</span></div>
+                    <div class="summary-row total"><span>Итого к оплате:</span><span id="cart-total">0 ₽</span></div>
+                    <button id="clear-cart" class="btn btn--outline btn--full">Очистить корзину</button>
+                    <button id="checkout-btn" class="btn btn--primary btn--full">Оформить заказ</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__col"><h3>Вкус & Точка</h3><p>Ресторан авторской кухни</p><p><i class="fas fa-star" style="color:#c7a04b;"></i><i class="fas fa-star" style="color:#c7a04b;"></i><i class="fas fa-star" style="color:#c7a04b;"></i><i class="fas fa-star" style="color:#c7a04b;"></i><i class="fas fa-star-half-alt" style="color:#c7a04b;"></i> 4.8</p></div>
+                <div class="footer__col"><h3>Меню</h3><ul><li><a href="menu.html">🍢 Закуски</a></li><li><a href="menu.html">🥣 Супы</a></li><li><a href="menu.html">🍽 Основные</a></li><li><a href="menu.html">🍰 Десерты</a></li><li><a href="menu.html">🍷 Напитки</a></li></ul></div>
+                <div class="footer__col"><h3>Контакты</h3><ul><li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li><li><i class="fas fa-envelope"></i> info@vkus-tochka.ru</li><li><i class="fas fa-map-marker-alt"></i> Москва, Тверская, 15</li><li><i class="fas fa-clock"></i> 12:00 — 00:00</li></ul></div>
+                <div class="footer__col"><h3>Соцсети</h3><div class="social-links"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-telegram"></i></a><a href="#"><i class="fab fa-vk"></i></a><a href="#"><i class="fab fa-whatsapp"></i></a></div><p><i class="fas fa-credit-card"></i> Принимаем карты</p><p><i class="fas fa-truck"></i> Доставка от 1500 ₽</p></div>
+            </div>
+            <div class="footer__bottom"><p>© 2026 Вкус & Точка. Все права защищены.</p><p><a href="#" style="color:#999;">Политика конфиденциальности</a> | <a href="#" style="color:#999;">Пользовательское соглашение</a></p></div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
